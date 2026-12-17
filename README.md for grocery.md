@@ -12,4 +12,19 @@
 
 **To run:** Save the data as `grocery.csv`, then run `analysis.R`.
 
+## Plots
+
+### Scatter Plot Matrix
+![Scatter Plot Matrix](Scatter_plot_matrix.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](correlation_heatmap.png)
+
+### Residual Diagnostics
 ![Diagnostics](residual_diagnostics.png)
+
+### Normal Q-Q Plot
+![Normal Q-Q Plot](normal_qq_plot.png)
+
+### Residual Boxplot
+![Residual Boxplot](residual_boxplot.png)
