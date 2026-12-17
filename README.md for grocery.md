@@ -12,4 +12,4 @@
 
 **To run:** Save the data as `grocery.csv`, then run `analysis.R`.
 
-![Diagnostics](figures/residual_diagnostics.png)
+![Diagnostics](residual_diagnostics.png)
